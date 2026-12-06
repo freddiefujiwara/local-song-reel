@@ -1,26 +1,26 @@
 # local-song-reel
 
-歩いて撮った動画素材から、その場所のオリジナルソングを作り、歌詞テロップ付きの縦型リールに仕上げるためのスキルです。
+Turn videos from a walk into an original song about the place and a vertical reel with lyrics on screen.
 
-## 何ができるか
+## What it does
 
-1. **素材の確認** — 動画を全本確認し、映っている場所と順路を特定します。映っていないものは歌詞に入れません。
-2. **場所の下調べ** — 公式情報を優先して、創業年・歴史・名前の読みなどを確認します。
-3. **歌詞の作成** — 順路どおりに場所を並べた歌詞を、表示用の漢字版と、Suno用の「かな版」の2種類で作ります（Sunoは漢字の読みを間違えるため）。
-4. **Sunoで生成** — 承認済みの歌詞とスタイルで生成し、採用テイクだけを保存します。
-5. **リール編集** — 歌唱タイミングを解析し、歌詞テロップを実際の歌い出しに合わせて表示します。テロップは看板や顔と重ならない位置に置きます。
-6. **カバーとキャプション** — リールのフレームを使ったコラージュカバーと、投稿用キャプションまで用意します。
+1. **Check the clips.** Review every video to identify the places you filmed and the order you visited them. Leave places out of the lyrics if they do not appear in the clips.
+2. **Look up the places.** Start with official sources. Check details such as opening years, local history, and how to read names.
+3. **Write the lyrics.** Put the places in the order you visited them. Make one version with kanji for the screen and another with kana for Suno, which can misread kanji.
+4. **Make the song in Suno.** Use the lyrics and style you approved. Save only the take you choose.
+5. **Edit the reel.** Find where each line starts in the recording and show the lyrics at that moment. Keep the text clear of signs and faces.
+6. **Make the cover and caption.** Build a collage from frames in the reel and write a caption for the post.
 
-## 使い方
+## How to use it
 
-`SKILL.md` をスキルの置き場所（例: `~/.claude/skills/local-song-reel/` や Muse のカスタムスキルフォルダ）に置いてください。あとは散歩や旅行の動画素材を渡して「この素材で歌を作って」と頼むだけです。
+Put `SKILL.md` in your skills folder. For example, use `~/.claude/skills/local-song-reel/` or your Muse custom skills folder. Then share clips from a walk or trip and ask, “Make a song from these clips.”
 
-## 前提
+## What you need
 
-- Suno のアカウント（曲の生成に使います）
-- ffmpeg（動画の編集に使います）
-- 音声の文字起こし手段（テロップのタイミング合わせに使います。例: faster-whisper）
+- A Suno account to make the song.
+- ffmpeg to edit the video.
+- A speech-to-text tool such as faster-whisper to time the lyrics.
 
-## ライセンス
+## License
 
 MIT
